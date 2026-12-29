@@ -22,4 +22,7 @@ security:  Kali Linux, Splunk, ELK, Active Directory, OSINT, forensics tooling
 ai:        Ollama, Claude Code, MCP, Hugging Face
 ```
 
-More at [flimtix.dev](https://flimtix.dev).
+More at:
+- [flimtix.dev](https://flimtix.dev)
+- [Project writeups](https://flimtix.dev/projects/)
+- [Blog](https://flimtix.dev/blog/)
